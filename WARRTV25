@@ -23,14 +23,16 @@ https://183.giatvcdn.com/ssh101/ssh101/tele6/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/wFLRx5gQ/imagen-2026-01-02-130829760.png" group-title="BOLIVIA", ADA DIGITAL
 https://edge.enhdtv.com/8214/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/VckHkBY9/images.jpg" group-title="BOLIVIA", ASPLUR TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0pVvV2Bn/unnamed.png" group-title="BOLIVIA", GO HD
+https://stmv1.voxtvhd.com.br/vavizacli/vavizacli/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Vc4mtC1r/images.jpg" group-title="BOLIVIA", SOL TV
+https://edge.enhdtv.com/soltv/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://canales.asplurtv.com/logo_asiestv.png" group-title="BOLIVIA", ASI ES TV
 https://edge.enhdtv.com/asiestv/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/svT6rGQz/SEO.jpg" group-title="BOLIVIA", RED AMERICA
-https://edge.enhdtv.com/redamerica/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/zhhznS3t/11111111111.webp" group-title="BOLIVIA", COSMOS TV 1
 https://canaletaplus.com:3922/hybrid/play.m3u8
@@ -44,8 +46,6 @@ https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/5WPZsd2V/1.png" group-title="BOLIVIA", RED SIGLO XXI
 https://edge.enhdtv.com/sigloxxi/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-logo="https://dmoda.com.bo/wp-content/uploads/2025/07/07.1-600-X-600.png" group-title="BOLIVIA", DE MODA TV
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/jkh1g7ns/images-1.jpg" group-title="BOLIVIA", TV OFF 1
 https://edge.enhdtv.com/tvoff/index.mpd
 
@@ -58,14 +58,17 @@ https://master.tucableip.com/audiokisstv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/8YhHQhj/images.jpg" group-title="BOLIVIA", NEOTV HD 
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4eNH7JS.png" group-title="BOLIVIA", IN TV (Bolivia)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4eNH7JS.png" group-title="BOLIVIA", IN TV 
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr_720.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/BHjVsfhR/22222222.jpg" group-title="BOLIVIA", TDT HD
-https://video01.brascast.com/juan6318/juan6318/playlist.m3u8?hls_ctx=1j737557
+https://video01.brascast.com/juan6318/juan6318/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://oncologiamolecular.com.bo/storage/blog-image/normal/blog-image_MVfr4GlZ1XcSevHdKsqk.jpg" group-title="BOLIVIA", EL DEBER TV
+#EXTINF:-1 tvg-logo="https://oncologiamolecular.com.bo/storage/blog-image/normal/blog-image_MVfr4GlZ1XcSevHdKsqk.jpg" group-title="BOLIVIA", EL DEBER TV 1
 https://master.tucableip.com/eldebertv/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-logo="https://oncologiamolecular.com.bo/storage/blog-image/normal/blog-image_MVfr4GlZ1XcSevHdKsqk.jpg" group-title="BOLIVIA", EL DEBER TV 2
+https://live.eu-north-1a.cf.dmcdn.net/sec2(JGET9JmTJOYWnarP8sZwIqH3HSALBqx7C9cO4hpiE7X2704eU-Fpm_-vIqesKHlgQB-fnjjlpuf85WVKY6JSqqVcQbnwnisehX8A9qrn-R517HpmFA5NT10SyDTB9v-4)/dm/3/x9o85bc/d/live-720.m3u8#cell=lcf-eu-north-1a
 
 #EXTINF:-1 tvg-logo="https://tvinsur.com/wp-content/uploads/2023/12/vision-tv-solola.webp" group-title="BOLIVIA", VISION TV
 https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
@@ -79,7 +82,7 @@ https://stv2.boliviaplay.com.bo/hls/0/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/xCJhqyJ/DELTA-TV-HD-02.jpg" group-title="BOLIVIA", DELTA TV HD
 https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/mvMRNou.png" group-title="BOLIVIA", TELE ESTRELLA 1
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mvMRNou.png" group-title="BOLIVIA", TELE ESTRELLA 
 https://edge.enhdtv.com/teleestrella/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/FbTLBb6F/1.png" group-title="BOLIVIA", FAP TV
@@ -88,15 +91,13 @@ https://edge.enhdtv.com/faptv/index.mpd
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yFLpZ0Yg/45654654645645.jpg" group-title="BOLIVIA", CEACOM 
 https://eu1.servers10.com:8081/ceacom/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/pN1aZEuwKrzn1ffaVWgnK1-AXQuIcBRqcbW8F2NK24Wdk2evewuglh2sxG2xIHlH6Qw" group-title="BOLIVIA", TV SHOW ORURO
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bgscxnc/LATINA-HD.jpg" group-title="BOLIVIA", TV LATINA HD
 https://castv10.plugstreaming.com:19360/redtv/1080p.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/d4d5kZsZ/1.jpg" group-title="BOLIVIA", F13
 https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8
 
-#EXTINF:-1 tvg-logo="https://cd1.eju.tv/wp-content/uploads/2021/07/img_60dde7e8d5c6c.png" group-title="BOLIVIA", F10 (opc1)
+#EXTINF:-1 tvg-logo="https://cd1.eju.tv/wp-content/uploads/2021/07/img_60dde7e8d5c6c.png" group-title="BOLIVIA", F10 
 https://tv2.bitstreaming.net:3235/multi_live/play_src.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HpzmS80F/RTPP.jpg" group-title="BOLIVIA", RTP
@@ -116,9 +117,6 @@ https://live.enhdtv.com:8081/8190/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://vocesdelsurunidas.org/wp-content/uploads/2018/12/TVU-LOGO.jpg" group-title="BOLIVIA", TVU (INTERNACIONAL)
 https://live.enhdtv.com:8081/8026/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/81Y2dXn/111.png" group-title="BOLIVIA", RADIO CONTENIDOS
-https://master.tucableip.com/ascontenido/mono.m3u8
 
 #EXTINF:-1 tvg-logo="http://tvmi.com.bo/wp-content/uploads/sites/2/2018/10/logocadenaa.png" group-title="BOLIVIA", CADENA A
 https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/chunklist_w375465792.m3u8
@@ -201,9 +199,6 @@ https://ip.sitelco.cl:8443/live/rolatv/1346/87.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1323980288209395717/tdoWKkmL_400x400.jpg" group-title="BOLIVIA", DEPORTE TOTAL
 https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/WWFDLhmm/11.jpg" group-title="BOLIVIA", INEDITA FHD
-
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/8XHSVWY/IMG-20210613-153444.png" group-title="BOLIVIA", IMPERIAL TV
 https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8
 
@@ -212,14 +207,6 @@ https://ares.disfrutaenlared.com:1936/vtvcanal/vtvcanal/chunklist_w783909411.m3u
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/QxdxvYcB/RETRO-MAGICO-HD.jpg" group-title="BOLIVIA", RETROMAGICO 
 https://183.giatvcdn.com/ssh101/ssh101/retromagicocnl/chunks.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1604_ZTV_Anime.png", ZTV ANIME
-https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/WzJLqDM/ANIME-STATION-HD.jpg" group-title="BOLIVIA", ANIME STATION TV HD
-#EXTINF:-1 tvg-logo="https://i.ibb.co/WzJLqDM/ANIME-STATION-HD.jpg" group-title="BOLIVIA", ANIME CHANNEL
-
-
 
 #EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/fb8c01f83f28e273af1edd823437795d.webp" group-title="BOLIVIA", TODO CINE
 https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playlist_3.m3u8
@@ -236,23 +223,14 @@ https://run-rt-es.otteravision.com/run/rt_es/rt_es_720p_high.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/21gLd0vPtvL.png" group-title="BOLIVIA", CINE ACCION
 https://run-ra-es.otteravision.com/run/ra_es/ra_es_720.m3u8
 
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/21gLd0vPtvL.png" group-title="BOLIVIA", CINE CRIMEN 1
-https://stream.ads.ottera.tv/cl/261128dc5fs80ipaqc73fjdhgg/854x480_1355200_2_f.m3u8?i=728_3527
-
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/21gLd0vPtvL.png" group-title="BOLIVIA", CINE CRIMEN 2
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/21gLd0vPtvL.png" group-title="BOLIVIA", CINE CRIMEN 
 https://run-rucrl.otteravision.com/run/rucrl/rucrl_720.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/8f667db78acfeca3e792be86616ee96f.webp" group-title="BOLIVIA", CiNE FRIKI
+#EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/8f667db78acfeca3e792be86616ee96f.webp" group-title="BOLIVIA", CINE FRIKI
 https://zylo-cinefriki-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-cinefriki-rakuten/CDN/master.m3u8?
 
 #EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/bb42115ec41fea4ac36dec93b294d2e2.webp" group-title="BOLIVIA", RUNTIME SP
 https://run-rt-uh.otteravision.com/run/rt_uh/rt_uh_720.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/f9dd7fbcec1e40c2b1b43f99c2d490f9.webp" group-title="BOLIVIA", POPCORN
-https://stream.ads.ottera.tv/cl/261128dc5fq7u2ug4s73cd0h60/854x480_1355200_3_f.m3u8?i=475_16640
-
-#EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/51e560600b65af19f305f491df5d04ac.webp" group-title="BOLIVIA", TV CLASSICO
-
 
 #EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/aac2f08ae5a1c77838cc33fa483754d9.webp" group-title="BOLIVIA", CANELA CLASSICOS
 https://amg00658-amg00658c9-canelatv-international-7219.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-clasicosuslt-canelatvinternational/playlist.m3u8
