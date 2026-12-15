@@ -18,7 +18,7 @@ https://cloudvideo.servers10.com:8081/8230/tracks-v1a1/mono.m3u8
 https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JwffGdwT/111111.jpg" group-title="BOLIVIA", CALDE VISION
-https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/chunklist_w1737188976.m3u8
+https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/chunklist_w1668528013.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0jyrJCMB/333.jpg" group-title="BOLIVIA", IMAGEN UNIVERSAL TV
 https://imagenuniversaltv.net:3771/live/iutvlive.m3u8
@@ -57,7 +57,7 @@ https://edge.enhdtv.com/8214/tracks-v1a1/mono.m3u8
 https://edge.enhdtv.com/unicatv/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Vc4mtC1r/images.jpg" group-title="BOLIVIA", SOL TV
-https://edge.enhdtv.com/soltv/tracks-v1a1/mono.m3u8
+https://5790d294af2dc.streamlock.net/streamtv/streamtv/chunklist_w950322593.m3u8
 
 #EXTINF:-1 tvg-logo="https://canales.asplurtv.com/logo_asiestv.png" group-title="BOLIVIA", ASI ES TV
 https://edge.enhdtv.com/asiestv/tracks-v1a1/mono.m3u8
@@ -253,9 +253,6 @@ https://183.giatvcdn.com/ssh101/ssh101/retromagicocnl/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/RpQtwjXH/SSS.jpg" group-title="BOLIVIA", DELMI TV
 https://183.giatvcdn.com/giatvplayout7/giatv-210634/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/fb8c01f83f28e273af1edd823437795d.webp" group-title="BOLIVIA", TODO CINE
-https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playlist_3.m3u8
-
 #EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/86d786223e6cb417c86e17d4d7e61bc6.webp" group-title="BOLIVIA", CANELA TV
 https://amg00658-amg00658c108-canelatv-international-7664.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00658-canelamediafast-canelatvlatamapp-canelatvinternational/cb7c3e167b726fddceca356486f214aa880e62815d31dc326aa053c372c5155c86b4a2c9ea18bd6e7eff62812b53310d0c78ce07de6c19a08724fc0e733f070afe88b37bc7991919d581512c2eb86a5657fa0505926359238fb95458cc7d927c0618e7463c0663dded58ad7742b3d948de2976c3b2dc6739635a4d8b0c0ce3f20aabfae54010df64a0ac1d49c32e58ef8740c1c914b980dc09cf178777a412ccf098b1f128430e4e528365c01b4b3f007295896f9ac82fceb0f85a18ecbfacdb7c2f8b909ceb5a34c6664e59eaf6c8be1f9f59aedb61e96446db60f82fe450dbcbd369c7812ec08d8b7f082f18a9c1496824a1aa8c8bc40532a75c0bc383ed5e7383ff187446863896726b70a7f4c5108bd406d69817c5e53953689bd1729293e4d7b4f0951cc87e8ad5e2c26c141e2d544bc67aa79966d4668f28f99e43700c1c048b9347c180d6467f3319d6ce0ea66671d3ec828ddb012cd9204a0a9a07f76f453d9c7a3c06a0479eb73376802a06844f4cdd51278544f3a06cb8e7ecec083fbac9d400984beaa601c6f912a30e6d015a5393fceab7f41b9082f63bbe94dbbd69955b02faca4bb6/188/1280x720_3849560/index.m3u8
 
@@ -278,7 +275,7 @@ https://zylo-cinefriki-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-cinefr
 https://run-rt-uh.otteravision.com/run/rt_uh/rt_uh_720.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/aac2f08ae5a1c77838cc33fa483754d9.webp" group-title="BOLIVIA", CANELA CLASSICOS
-https://amg00658-amg00658c9-canelatv-international-7219.playouts.now.amagi.tv/1080p/seg_2403511.ts
+https://amg00658-amg00658c9-canelatv-international-7219.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00658-canelamediafast-clasicosuslt-canelatvinternational/cb7c3e167b726fddceca356486f040aad35262815d62d4343aa056c372c3155d83eea7c9e41ee96b7eff62812b53310d0c78ce07de6c19a08724fc0e733f070afe88b37bc7991919d581512c2eb86a5657fa0505926359238fb85458cc7d927c0618e7463c0663dded58ad7742b3d948de2976c3b2dc6738635a4d8b0b5ab6a40cf1fae84013d03ea8ac1d49c32e58b6d411c0c91ceed1865c9a408772f846cff098b1f128430e4e528365c01b4b3f007295896f9ac82fceb0f85a18ecbfacdb7c2f8b909ceb5a34c6664e59eaf6c8be1f9f59aedb61e96446db60f82fe450dbcbd369c7812ec08d8b7f082f18a9c1496824a1aa8c8bc40532a75c0bc383ed5e7383ff187446863896726b70a7f4c5108bd406d69817c5e53953689bd1729293e4d7b4f0951cc87e8ad5e2c26c141f2d544bc67aa79966d4668f28f99e43700c1c048b9347c180d6467f3319d7ce0ea66671d3ec828ddb012cd9204a0a9a07f76f453d9c7a3c06a0479eb73376802a06844f4cdd51278544f3a06cb8e7ecec083fbac9d400984beaa601c6f912a30e6d0c555393dba2a3f51b1f35319996b71f65f5b3a03d78948743/157/854x480_2081040/index.m3u8
 
 
 
