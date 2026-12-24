@@ -125,7 +125,7 @@ https://eu1.servers10.com:8081/ceacom/index.m3u8
 https://castv10.plugstreaming.com:19360/redtv/1080p.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/d4d5kZsZ/1.jpg" group-title="BOLIVIA", F13
-https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8
+https://ares.disfrutaenlared.com:1936/exitosa/exitosa/chunklist_w1824155286.m3u8
 
 #EXTINF:-1 tvg-logo="https://cd1.eju.tv/wp-content/uploads/2021/07/img_60dde7e8d5c6c.png" group-title="BOLIVIA", F10 
 https://tv2.bitstreaming.net:3235/multi_live/play_src.m3u8
